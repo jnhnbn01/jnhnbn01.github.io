@@ -515,6 +515,55 @@ ul {
   margin-bottom: 0;
 }
 
+/* Research questions: plain blockquote style */
+.questions-label {
+  margin: 32px 0 14px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.questions {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 18px;
+  max-width: 68ch;
+}
+
+.question {
+  padding: 2px 0 2px 16px;
+  border-left: 3px solid var(--border);
+  transition: border-color 0.2s ease;
+}
+
+.question:hover {
+  border-left-color: var(--accent);
+}
+
+.question-text {
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+
+.question-tags {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 4px;
+  color: var(--accent);
+  font-size: 13.5px;
+  font-weight: 500;
+}
+
+.question-tags li + li::before {
+  content: "·";
+  margin: 0 0.5em;
+  color: var(--text-muted);
+}
+
 /* =========================================================
    News
    ========================================================= */
@@ -741,7 +790,7 @@ ul {
 /* =========================================================
    Scroll reveal: items float up one by one (only when JS is available)
    ========================================================= */
-.js :is(.hero, .section-title, .about p, .news li, .entry, .awards li):not(.risen) {
+.js :is(.hero, .section-title, .about p, .questions-label, .question, .news li, .entry, .awards li):not(.risen) {
   opacity: 0;
   transform: translateY(26px);
   filter: blur(3px);
@@ -759,7 +808,7 @@ ul {
   *, *::before, *::after {
     transition: none !important;
   }
-  .js :is(.hero, .section-title, .about p, .news li, .entry, .awards li):not(.risen) {
+  .js :is(.hero, .section-title, .about p, .questions-label, .question, .news li, .entry, .awards li):not(.risen) {
     opacity: 1;
     transform: none;
     filter: none;

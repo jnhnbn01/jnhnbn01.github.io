@@ -62,7 +62,7 @@
     <!-- ============ Profile ============ -->
     <section class="hero">
       <div class="hero-text">
-        <p class="eyebrow" aria-label="ML · AI · Robotics"><span class="typed" aria-hidden="true">ML · AI · Robotics</span><span class="caret"></span></p>
+        <p class="eyebrow" aria-label="ML · AI · World Model"><span class="typed" aria-hidden="true">ML · AI · Robotics</span><span class="caret"></span></p>
         <h1 class="name">Hyeonbeen Jeon</h1>
         <ul class="social">
           <li>
@@ -112,6 +112,36 @@
         Before that, I was an undergraduate researcher at <a href="https://ai-isl.yonsei.ac.kr">AI-ISL</a>,
         <a href="https://www.yonsei.ac.kr/">Yonsei University</a>, advised by Prof. Albert No.
       </p>
+
+      <h3 class="questions-label">Research Questions</h3>
+      <ol class="questions">
+        <li class="question">
+          <div class="question-body">
+            <div class="question-text">Can video models internalize explicit world properties&mdash;such as persistence, consistency, and physical dynamics&mdash;within their implicit world representations?</div>
+            <ul class="question-tags" aria-label="Topics">
+              <li>Video World Models</li>
+            </ul>
+          </div>
+        </li>
+        <li class="question">
+          <div class="question-body">
+            <div class="question-text">Can world models enable generalizable robot policies by planning over action-conditioned future predictions?</div>
+            <ul class="question-tags" aria-label="Topics">
+              <li>World Action Models</li>
+              <li>Latent Action Models</li>
+            </ul>
+          </div>
+        </li>
+        <li class="question">
+          <div class="question-body">
+            <div class="question-text">How well can the diffusion framework be extended to autoregressive generation, bridging the two dominant generative paradigms?</div>
+            <ul class="question-tags" aria-label="Topics">
+              <li>Autoregressive Video Diffusion</li>
+              <li>Diffusion LLMs</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
     </section>
 
     <!-- ============ Research interests ============
@@ -344,7 +374,7 @@
 
       // Scroll reveal: each item floats up as it enters the viewport (staggered per batch),
       // and is reset once it has fully left the viewport so it floats up again on return.
-      var RISE = '.hero, .section-title, .about p, .news li, .entry, .awards li';
+      var RISE = '.hero, .section-title, .about p, .questions-label, .question, .news li, .entry, .awards li';
       var items = Array.prototype.slice.call(document.querySelectorAll(RISE));
       function onRiseEnd(ev) {
         if (ev.target !== this || ev.propertyName !== 'opacity') return;
